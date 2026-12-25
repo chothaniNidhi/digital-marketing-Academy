@@ -1,0 +1,483 @@
+﻿import { Module } from '../../types/lms';
+import { buildLesson, buildSixCategoryQA } from '../contentHelpers';
+
+export const supBrandPsych: Module = {
+  id: 'sup-brand-psych',
+  number: 13,
+  code: 'SUP-03',
+  title: 'Brand Positioning, Psychology, Budgets & Compliance',
+  shortTitle: 'Brand & Compliance',
+  description:
+    'Optional specialist track separate from the 120-hour core course. Strengthen strategic judgment with brand positioning, marketing psychology, consumer behaviour, budget management, campaign planning, advertising compliance, and privacy/data protection.',
+  durationHours: 4,
+  theoryHours: 1,
+  practicalHours: 3,
+  difficulty: 'intermediate',
+  skillKey: 'brand_compliance',
+  finalDeliverableTitle: 'Positioning Charter, Budget Plan & Compliance Audit',
+  isSupplementary: true,
+  accentColor: '#9333ea',
+  tools: [
+    { name: 'Google Docs', cost: 'Free', note: 'Positioning statements, campaign briefs, and compliance checklists.' },
+    { name: 'Google Sheets', cost: 'Free', note: 'Budget pacing, 70/20/10 allocation, and scenario forecasting.' },
+    { name: 'Google Slides / Canva', cost: 'Freemium', note: 'Perceptual positioning maps and executive campaign plans.' },
+  ],
+  chapters: [
+    {
+      id: 'sup3-c1',
+      moduleId: 'sup-brand-psych',
+      number: 1,
+      title: 'Brand Positioning, Psychology & Consumer Behaviour',
+      description: 'Understand why customers choose one brand over another and apply behavioral psychology ethically.',
+      estimatedHours: 1.5,
+      topicsCovered: ['Brand positioning', 'Marketing psychology', 'Consumer behaviour'],
+      lessons: [
+        buildLesson({
+          id: 'sup3-c1-l1',
+          moduleId: 'sup-brand-psych',
+          chapterId: 'sup3-c1',
+          title: 'Brand positioning, Marketing psychology & Consumer behaviour',
+          durationMinutes: 45,
+          level: 'intermediate',
+          isSupplementary: true,
+          introduction:
+            'Tactics fail when a brand sounds identical to every competitor. Brand positioning clarifies why you deserve attention, consumer behaviour explains how people actually evaluate choices, and ethical marketing psychology helps messages land clearly without manipulation.',
+          learningObjectives: [
+            'Write a sharp positioning statement using Target Audience, Category, Key Differentiator, and Proof.',
+            'Plot competitors on a 2Ã—2 perceptual map to spot uncrowded market space.',
+            'Apply core ethical behavioral triggers: Social Proof, Loss Aversion, Anchoring, Scarcity (real only), Authority, and Reciprocity.',
+            'Map cognitive biases and trust hurdles inside real consumer buying decisions.',
+          ],
+          meaningAndDefinition:
+            'Brand positioning is the deliberate place a brand occupies in a customerâ€™s mind relative to competitors. Consumer behaviour studies how individuals search, evaluate, decide, and post-evaluate purchases. Marketing psychology applies evidence-based behavioral science to make value clearer and decisions easierâ€”never deceptive.',
+          detailedExplanation: [
+            'If your homepage says "Best Quality, Affordable Price, Great Service", you have zero positioningâ€”because every competitor claims the same words. Real positioning forces a trade-off: who is this specifically FOR, what problem does it solve differently, and what proof backs the claim? (Example: Volvo owns "safety"; Stripe owns "developer-first payments"; Notion owns "connected workspace flexibility".)',
+            'Consumers do NOT behave like pure spreadsheets. They use mental shortcuts (heuristics): they look at peer reviews (Social Proof), weigh losses twice as heavily as equivalent gains (Loss Aversion), anchor prices against the first number shown (Price Anchoring), and suffer decision paralysis when given 20 confusing options (Paradox of Choice).',
+            'Ethical boundary matters: real scarcity ("Only 6 workshop seats left in Room B") builds clarity; fake countdown timers that reset on refresh destroy brand trust and violate consumer protection laws in many countries. Use psychology to reduce confusion and highlight genuine valueâ€”never to trick buyers.',
+          ],
+          importantTerminology: [
+            { term: 'Positioning Statement', definition: 'Internal formula: For [target], [brand] is the [category] that [key benefit] because [reason to believe].' },
+            { term: 'Perceptual Map', definition: 'A 2Ã—2 visual grid comparing competitors along two buyer-valued axes (e.g., Price vs Customization).' },
+            { term: 'Social Proof', definition: 'People look to othersâ€™ reviews, testimonials, ratings, and usage numbers to lower perceived risk.' },
+            { term: 'Price Anchoring', definition: 'Using an initial reference price or tier to frame how affordable a target option appears.' },
+            { term: 'Cognitive Friction', definition: 'Mental effort or doubt caused by jargon, clutter, hidden terms, or too many choices.' },
+          ],
+          howItWorks: [
+            'Research customer interviews/reviews to capture the exact language buyers use for pain points.',
+            'Plot top 5 competitors on a 2Ã—2 perceptual map to expose crowded vs open territory.',
+            'Draft a single-sentence positioning statement and derive 3 messaging pillars with proof.',
+            'Audit landing pages and ads for ethical persuasion cues (specific reviews, clear guarantee, simple 3-tier pricing).',
+          ],
+          whyBusinessesUseIt: [
+            'Escapes destructive price-cutting wars by competing on clear differentiated value.',
+            'Lowers ad CPA because standout messaging earns higher CTR and recall.',
+            'Increases conversion rate by matching real human decision heuristics.',
+          ],
+          typesAndCategories: [
+            { name: 'Category Specialist Positioning', description: 'Owning a tight niche segment.', example: 'CRM designed specifically for dental clinics.' },
+            { name: 'Attribute / Outcome Positioning', description: 'Dominating one measurable advantage.', example: 'Fastest 15-minute grocery delivery in a neighborhood.' },
+            { name: 'Ethical Persuasion Triggers', description: 'Proof-based psychological clarity.', example: 'Reciprocity (free calculator), Authority (certified guide), Social Proof (verified reviews).' },
+          ],
+          realWorldExamples: [
+            {
+              brandOrScenario: 'Simulated Local English Coaching Institute',
+              context: 'Changed generic slogan "Best English Classes in Town" to "Spoken English Confidence for Working Engineers â€” 8-Person Weekend Cohorts".',
+              outcome: 'Narrowing audience and format clarifies fit immediately and justifies stronger fees than crowded mass-lecture centers.',
+              isSimulated: true,
+            },
+          ],
+          professionalUseCases: [
+            'Writing homepage hero messaging, pricing tables, and brand positioning decks.',
+            'Auditing checkout and pricing pages for paradox of choice and dark patterns.',
+            'Translating customer review mining into authentic ad hooks.',
+          ],
+          toolsRequired: [
+            { name: 'Google Slides / Canva', cost: 'Freemium', purpose: 'Draw 2Ã—2 competitor perceptual positioning maps.' },
+            { name: 'Google Docs', cost: 'Free', purpose: 'Document positioning charter and messaging matrix.' },
+          ],
+          toolTutorials: [
+            {
+              toolName: 'Build a 2Ã—2 Perceptual Map in Canva / Slides',
+              costType: 'Free',
+              requiresLiveAccount: false,
+              steps: [
+                'Draw vertical and horizontal axes representing TWO criteria customers genuinely care about (e.g., Beginner-Friendly â†” Enterprise, Low Price â†” Premium Guided).',
+                'Place 5 competitor logos accurately using real website pricing and feature claims.',
+                'Circle the white-space quadrant you can realistically defend with your strengths.',
+                'Write one positioning sentence explaining why your target buyer chooses that quadrant.',
+              ],
+              outputPreview: 'Axes: Self-Serve vs Done-For-You | Budget vs Premium â†’ White space: Guided Mid-Market Specialist.',
+            },
+          ],
+          practicalDemonstration: {
+            title: 'Ethical Pricing Page Psychology Makeover',
+            scenario: 'Simulated SaaS app showing 5 confusing plans with no clear recommendation.',
+            steps: [
+              'Reduce 5 confusing tiers to 3 distinct plans (Starter, Growth, Team).',
+              'Anchor visually by placing Growth (most suitable for core persona) highlighted with "Recommended for Small Teams".',
+              'Eliminate dark patterns: show annual vs monthly billing clearly and keep cancellation straightforward.',
+            ],
+            sampleOutput: 'Clear 3-tier layout lowers decision paralysis and builds buyer trust immediately.',
+          },
+          handsOnAssignment: {
+            title: 'Create a Positioning Charter & Behavioral Audit',
+            instructions: [
+              'Pick a real or fictional business and write its positioning statement using the 4-part formula.',
+              'Create a 2Ã—2 perceptual map placing 5 competitors.',
+              'Audit 1 public pricing or landing page and list 3 ethical psychology improvements (and flag any dark pattern to avoid).',
+            ],
+            deliverable: '2-page Positioning & Psychology slide deck or Google Doc.',
+            estimatedMinutes: 35,
+          },
+          expectedPracticalOutput: 'Differentiated positioning charter backed by visual competitor mapping and honest persuasion rules.',
+          commonMistakes: [
+            'Using empty superlatives ("#1 Quality", "Trusted Best Service") with zero proof.',
+            'Trying to target "everyone aged 18â€“65" instead of a defined beachhead persona.',
+            'Deploying fake countdown timers, fabricated review counts, or hidden subscription traps.',
+          ],
+          bestPractices: [
+            'Test positioning clarity: ask a stranger to explain who your product is for after reading only 5 seconds.',
+            'Always pair bold psychological hooks with real verifiable proof.',
+            'Simplify choice architecture on pricing and product comparison pages.',
+          ],
+          interviewQuestions: [
+            { question: 'What is the difference between brand positioning and branding/logo design?', sampleAnswer: 'Logos and colors are visual identity. Positioning is the strategic space and unique reason your target customer chooses you over named alternatives in the market.' },
+            { question: 'Give an example of ethical vs unethical scarcity in marketing.', sampleAnswer: 'Ethical scarcity reflects a real limitâ€”like 10 seats left in a live workshop. Unethical (fake) scarcity uses resetting countdown timers or invented "only 2 left" notices to pressure buyers deceptively.' },
+          ],
+          faqs: [
+            { question: 'Does narrowing my positioning shrink my potential market?', answer: 'Paradoxically, focused positioning attracts higher conversion rates, stronger word-of-mouth, and clearer ad targetingâ€”once you dominate a beachhead, you can expand smoothly.' },
+            { question: 'What is the Paradox of Choice?', answer: 'When buyers face too many similar options without guidance, anxiety rises and they often delay or abandon purchasing altogether.' },
+          ],
+          lessonSummary: 'Clear positioning differentiates you from competitors, consumer behaviour explains real heuristic decision-making, and ethical psychology turns complex choices into trustworthy, frictionless actions.',
+          qaItems: buildSixCategoryQA('sup3-c1-l1', 'Brand positioning and marketing psychology', {
+            basic: { q: 'Fill in the blank: A positioning statement defines Target, Category, Key Benefit, and what fourth element?', a: 'Reason to Believe (Proof / Differentiator).', ex: 'Claims without proof feel like empty slogans.', rw: 'Highlighting 10,000+ verified reviews or a unique patented mechanism.', why: 'Proof separates positioning from generic advertising hype.' },
+            intermediate: { q: 'What is Loss Aversion in consumer behaviour?', a: 'People feel the pain of losing something roughly twice as intensely as the pleasure of gaining something equivalent.', ex: 'Explains why "avoid wasting ad spend" often outperforms "get extra clicks".', rw: 'Free trials work partly because users hesitate to lose workflows they already built.', why: 'Framing real avoided risk motivates action ethically.' },
+            advanced: { q: 'Why do fake scarcity timers harm long-term brand equity and legal standing?', a: 'Repeat visitors catch resetting timers, eroding trust permanently, and consumer protection regulators actively fine deceptive dark patterns.', ex: 'Short-term click bumps never justify legal liability or churn.', rw: 'EU, UK, and FTC/consumer boards scrutinize false urgency claims closely.', why: 'Sustainable marketing depends on honest credibility.' },
+            scenario: { q: 'A B2B consulting page claims "We help all businesses grow faster." How would you reposition it?', a: 'Specify industry, stage, core bottleneck, and proofâ€”e.g., "Revenue ops & CRM clean-up for 10â€“50 person B2B SaaS teams losing pipeline visibility."', ex: 'Specificity immediately signals expertise to the exact right buyer.', rw: 'Prospects self-qualify quickly and book stronger discovery calls.', why: 'Sharp focus beats broad generic claims.' },
+            interview: { q: 'How do you measure whether your social proof is persuasive?', a: 'Check specificity (named role/company, specific problem solved, before/after context), placement near friction points/CTAs, and authenticity rather than generic "Great product!" blurbs.', ex: 'Specific relatable objections answered by real customers convert best.', rw: 'A short quote addressing shipping speed placed right beside Add to Cart.', why: 'Relevance beats volume of praise.' },
+            faq: { q: 'Is Price Anchoring ethical?', a: 'Yesâ€”when the higher tier or comparison value is genuine and accurately available (e.g., real Team tier next to Starter tier).', ex: 'Never invent fake inflated "original MSRP" strike-through prices.', rw: 'Transparent tier comparisons help buyers self-select accurately.', why: 'Context clarifies value honestly.' },
+          }),
+        }),
+      ],
+    },
+    {
+      id: 'sup3-c2',
+      moduleId: 'sup-brand-psych',
+      number: 2,
+      title: 'Marketing Budget Management & Campaign Planning',
+      description: 'Allocate budgets responsibly across channels, build realistic pacing trackers, and run integrated campaign briefs.',
+      estimatedHours: 1.5,
+      topicsCovered: ['Marketing budget management', 'Campaign planning'],
+      lessons: [
+        buildLesson({
+          id: 'sup3-c2-l1',
+          moduleId: 'sup-brand-psych',
+          chapterId: 'sup3-c2',
+          title: 'Marketing budget management & Campaign planning',
+          durationMinutes: 45,
+          level: 'intermediate',
+          isSupplementary: true,
+          introduction:
+            'Every marketing manager eventually gets asked: "Here is $5,000 for this quarterâ€”where should it go, and how will we know it worked?" Structured budget management and campaign planning turn loose ideas into accountable execution.',
+          learningObjectives: [
+            'Allocate budgets using the 70/20/10 framework (proven core, scaling bets, new experiments).',
+            'Track planned vs actual spend using daily/weekly pacing formulas in Google Sheets.',
+            'Build an end-to-end Campaign Brief (objective, audience, offer, channels, timeline, owner, KPIs, risks).',
+            'Apply top-down (revenue goal backwards) and bottom-up (channel capacity) budget forecasting safely.',
+          ],
+          meaningAndDefinition:
+            'Marketing budget management is the disciplined planning, allocation, pacing, and ROI evaluation of funds across people, tools, creative, and media spend. Campaign planning organizes a time-bound marketing push with clear goals, roles, assets, launch checklists, and post-mortem metrics.',
+          detailedExplanation: [
+            'Beginners often spend 100% of a budget on ads and $0 on creative, landing pages, or trackingâ€”causing great spend to fail on weak assets. Always budget holistically across (1) Working Media (actual Google/Meta ad spend), (2) Production & Tools (design, copy, software), and (3) Testing Reserve (10â€“15% buffer for winning scale-ups or experiments).',
+            'The 70/20/10 rule keeps teams balanced: put 70% into proven core channels returning reliable results, 20% into emerging growth levers showing promise, and 10% into controlled experiments. Never put 100% of cash into an untested platform all at once.',
+            'Daily pacing checks catch budget disasters early: if a $3,000/month campaign spends $180/day during Week 1, it is pacing to hit $5,400â€”nearly double the approved cap! Simple Google Sheets formulas (`Actual Spend Ã· Expected Spend to Date`) flag over- or under-pacing instantly.',
+          ],
+          importantTerminology: [
+            { term: '70/20/10 Budget Rule', definition: '70% proven channels, 20% expanding levers, 10% experimental tests.' },
+            { term: 'Budget Pacing', definition: 'Comparing actual spend to date against ideal pro-rated spend to finish precisely on budget.' },
+            { term: 'Working vs Non-Working Spend', definition: 'Working = media impressions/clicks; Non-working = tools, creative production, and agency/freelancer fees.' },
+            { term: 'Campaign Brief (1-Pager)', definition: 'Single alignment document stating Goal, Audience, Offer, Channels, Timeline, Budget, Owners, and KPIs.' },
+            { term: 'Post-Mortem Review', definition: 'Structured post-campaign recap capturing What Worked, What Failed, Actual vs Goal, and Next Action.' },
+          ],
+          howItWorks: [
+            'Start with the business objective (revenue, SQLs, signups) and work backwards using conservative assumed conversion rates.',
+            'Split budget into Working Media, Production/Tools, and 10% Test Reserve.',
+            'Write a 1-page Campaign Brief signed off by stakeholders BEFORE building ads or designs.',
+            'Set weekly pacing checks and pre-defined Kill / Scale thresholds.',
+            'Document outcomes honestly in a post-mortem (label assumptions vs live figures clearly).',
+          ],
+          whyBusinessesUseIt: [
+            'Prevents accidental overspend and mid-month cash crunches.',
+            'Aligns copywriters, designers, analysts, and leadership around one single source of truth.',
+            'Creates repeatable playbooks that improve ROI every quarter.',
+          ],
+          typesAndCategories: [
+            { name: 'Top-Down Budgeting', description: 'Set as % of target revenue (e.g., 8â€“12% depending on growth stage).', example: 'Leadership approves $30K annual marketing budget.' },
+            { name: 'Objective-Driven (Bottom-Up)', description: 'Calculating exact cost required to hit a lead/sales target.', example: '100 leads Ã— $25 assumed CPL = $2,500 working media.' },
+            { name: 'Seasonal / Launch Campaign Plan', description: 'Time-boxed sprint (pre-launch teaser, launch, urgency close, post-launch follow-up).', example: '30-day festival product drop plan.' },
+          ],
+          realWorldExamples: [
+            {
+              brandOrScenario: 'Simulated $3,000 Quarterly Launch Plan',
+              context: '70% ($2,100) High-Intent Google Search + Proven Email Tools, 20% ($600) Meta Retargeting & UGC production, 10% ($300) YouTube/Creator experiment.',
+              outcome: 'Protects core pipeline while funding structured creative tests cleanly.',
+              isSimulated: true,
+            },
+          ],
+          professionalUseCases: [
+            'Maintaining weekly Google Sheets budget pacing dashboards for managers.',
+            'Running product launch, webinar, and seasonal sale timelines.',
+            'Presenting concise budget reallocation memos backed by CPA/ROAS trends.',
+          ],
+          toolsRequired: [
+            { name: 'Google Sheets', cost: 'Free', purpose: 'Monthly pacing tracker, 70/20/10 split, backwards CPL calculator.' },
+            { name: 'Google Docs / Notion Free', cost: 'Free', purpose: '1-page Campaign Briefs and Post-Mortem docs.' },
+          ],
+          toolTutorials: [
+            {
+              toolName: 'Google Sheets â€” Budget Pacing Formula Setup',
+              costType: 'Free',
+              requiresLiveAccount: false,
+              steps: [
+                'Columns: Channel | Monthly Budget | Days Elapsed | Total Days | Ideal Spend to Date | Actual Spend | Pacing %.',
+                'Ideal Spend to Date formula: =(B2/D2)*C2.',
+                'Pacing % formula: =F2/E2 (100% = right on track; >110% = overspending alert; <85% = under-delivering alert).',
+                'Add Conditional Formatting: Red if >110%, Green if 90â€“110%, Amber if <90%.',
+              ],
+              outputPreview: 'Google Ads | Budget $2,000 | Day 15/30 | Ideal $1,000 | Actual $1,180 | Pacing: 118% (ALERT: Trim daily cap)',
+            },
+          ],
+          practicalDemonstration: {
+            title: 'Working Backwards from a Lead Target',
+            scenario: 'Simulated webinar needing 40 paying customers.',
+            steps: [
+              'Assume 10% webinar attendeeâ†’buyer conversion â†’ need 400 attendees (clearly labeled assumption).',
+              'Assume 40% registrantâ†’attendee show-up rate â†’ need 1,000 registrants.',
+              'At $3 assumed Cost Per Registrant â†’ need $3,000 working media (plus creative/tool reserve).',
+            ],
+            sampleOutput: '40 Sales â† 400 Attendees â† 1,000 Registrants â† $3,000 Media (Simulated planning model).',
+          },
+          handsOnAssignment: {
+            title: 'Build a $5,000 Simulated Campaign Plan & Pacing Tracker',
+            instructions: [
+              'Allocate $5,000 across Working Media, Production/Tools, and 70/20/10 channels inside Google Sheets.',
+              'Add live Ideal Spend and Pacing % formulas simulating Day 12 of 30.',
+              'Write a 1-page Campaign Brief including launch timeline, owners, KPIs, and Kill/Scale rules.',
+            ],
+            deliverable: 'Google Sheets pacing tracker + 1-page Campaign Brief.',
+            estimatedMinutes: 35,
+          },
+          expectedPracticalOutput: 'Formula-driven pacing sheet showing conditional alerts and an executive-ready brief.',
+          commonMistakes: [
+            'Spending 100% on media clicks with zero budget for landing page/creative improvements.',
+            'Ignoring pacing until Day 28 when the entire monthâ€™s budget is already exhausted.',
+            'Launching campaigns without pre-agreed KPIs or stakeholder sign-off.',
+          ],
+          bestPractices: [
+            'Hold a 10% reserve buffer to double down on winning ad sets.',
+            'Review pacing twice weekly during launches and every Monday in steady state.',
+            'Separate simulated forecast numbers from actual measured results clearly.',
+          ],
+          interviewQuestions: [
+            { question: 'How would you allocate a limited $2,000/month marketing budget for a new local clinic?', sampleAnswer: 'Start with free foundations (GBP, SEO basics, GA4), allocate ~70% to highest-intent local Google Search, ~20% to retargeting/local social awareness with strong creative, and keep ~10% as a testing buffer.' },
+            { question: 'What does "budget pacing at 130%" mean and what action do you take?', sampleAnswer: 'You are spending 30% faster than the calendar allowsâ€”if unchecked you will blow the monthly cap early. Audit recent bid/budget spikes, lower daily budgets proportionally across remaining days, and tighten wasted keywords/audiences.' },
+          ],
+          faqs: [
+            { question: 'What should always be included in a Kill Rule?', answer: 'A clear stop threshold agreed upfrontâ€”for example, "Pause any ad set spending 2Ã— target CPA with zero conversions after learning completes."' },
+          ],
+          lessonSummary: 'Smart budget management pairs 70/20/10 allocation and backwards goal math with automated pacing checks and crisp 1-page campaign briefs that align every contributor.',
+          quickFormulas: [
+            { name: 'Ideal Spend to Date', formula: '(Monthly Budget Ã· Days in Month) Ã— Days Elapsed', note: 'Baseline pacing target' },
+            { name: 'Pacing %', formula: 'Actual Spend Ã· Ideal Spend to Date', note: 'Target: 95%â€“105%' },
+            { name: 'Required Leads', formula: 'Target Customers Ã· Assumed Leadâ†’Customer CVR', note: 'Always label CVR as assumption when forecasting' },
+          ],
+          qaItems: buildSixCategoryQA('sup3-c2-l1', 'Budget management and campaign planning', {
+            basic: { q: 'Explain the 70/20/10 marketing budget split.', a: '70% proven core channels, 20% growing/promising levers, 10% experimental tests.', ex: 'Balances dependable pipeline with continuous innovation.', rw: 'Keeping search ads funded while testing YouTube Shorts ads with 10%.', why: 'Prevents gambling the entire budget on unproven ideas.' },
+            intermediate: { q: 'What is the difference between Working and Non-Working marketing spend?', a: 'Working spend buys media reach/clicks (Google/Meta ads); non-working covers tools, creative production, photography, and fees.', ex: 'Ignoring production fees makes total true CAC look artificially low.', rw: '$2,000 ad spend + $500 design + $100 software = $2,600 total campaign investment.', why: 'True ROI must include ALL costs.' },
+            advanced: { q: 'Why pre-agree "Kill & Scale" thresholds inside the campaign brief before launch?', a: 'Removes emotional bias once live spend starts fluctuating.', ex: 'Teams often over-hold losing ads out of sunk-cost bias or kill winners too early.', rw: 'Agreeing "Scale +20% if CPA stays under $20 for 5 days" enables fast calm decisions.', why: 'Objective rules protect capital and momentum.' },
+            scenario: { q: 'By Day 10 of a 30-day month, a $3,000 campaign spent $1,650. Calculate pacing % and next daily cap.', a: 'Ideal spend at Day 10 = $1,000 â†’ Pacing = 165%. Remaining budget = $1,350 across 20 remaining days â†’ new daily cap = $67.50/day.', ex: 'Immediate recalibration finishes cleanly on budget.', rw: 'Trimming daily spend saves the client from a surprise $4,950 bill.', why: 'Simple division prevents overspend disasters.' },
+            interview: { q: 'What belongs in a 1-page Campaign Brief?', a: 'Objective & KPIs, Target Audience, Core Offer/Hook, Channels & Assets, Budget & Pacing, Launch Timeline/Owners, Tracking/UTMs, and Risks/Kill Rules.', ex: 'Eliminates misaligned creative and missing tracking links.', rw: 'Designers, media buyers, and founders all read the same brief before execution.', why: 'Clarity prevents costly launch rework.' },
+            faq: { q: 'Can you promise exact ROI before launching a new campaign?', a: 'Noâ€”share conservative simulated forecast ranges clearly labeled as assumptions, then replace them with live performance data after testing.', ex: 'Honesty builds executive trust far better than guaranteed fantasies.', rw: 'Presenting Low / Base / Stretch scenarios keeps expectations realistic.', why: 'Market auctions and creative performance fluctuate.' },
+          }),
+        }),
+      ],
+    },
+    {
+      id: 'sup3-c3',
+      moduleId: 'sup-brand-psych',
+      number: 3,
+      title: 'Digital Marketing Compliance, Privacy & Data Protection',
+      description: 'Protect brands and users by applying advertising disclosure rules, email consent laws, cookie/privacy fundamentals, and ethical AI/data hygiene.',
+      estimatedHours: 1,
+      topicsCovered: ['Digital marketing compliance', 'Privacy and data protection'],
+      lessons: [
+        buildLesson({
+          id: 'sup3-c3-l1',
+          moduleId: 'sup-brand-psych',
+          chapterId: 'sup3-c3',
+          title: 'Digital marketing compliance & Privacy and data protection',
+          durationMinutes: 45,
+          level: 'intermediate',
+          isSupplementary: true,
+          introduction:
+            'One reckless shortcutâ€”buying a scraped email list, hiding #ad, copying copyrighted images, or firing tracking pixels before consentâ€”can trigger domain bans, platform suspensions, or steep legal fines. This lesson gives beginners practical, plain-English compliance guardrails.',
+          learningObjectives: [
+            'Understand core privacy principles behind GDPR (EU/UK), CCPA/CPRA (California), and DPDP Act (India) style frameworks.',
+            'Apply email compliance rules (opt-in consent, sender identification, physical address, 1-click unsubscribe).',
+            'Spot common ad/content compliance violations: misleading claims, undisclosed endorsements, copyright misuse, and dark patterns.',
+            'Follow safe data-handling hygiene (never paste customer PII into public AI chats or unencrypted shared sheets).',
+          ],
+          meaningAndDefinition:
+            'Digital marketing compliance means obeying advertising laws, platform policies, copyright rules, and anti-spam mandates. Privacy and data protection govern how businesses collect, store, obtain consent for, process, and delete personal customer data transparently and lawfully.',
+          detailedExplanation: [
+            'Notice: This educational lesson builds everyday marketing awarenessâ€”it is NOT formal legal advice. Always involve qualified legal counsel for regulated industries (healthcare, finance, childrenâ€™s products) or complex multi-country launches.',
+            'Modern privacy frameworks share five common-sense pillars: (1) Lawfulness & Transparency (tell users clearly what data you collect and why), (2) Consent (especially for marketing emails and non-essential cookies/pixels where required), (3) Data Minimization (only collect fields you genuinely need), (4) Security (protect exported CSVs with access controls), and (5) User Rights (easy opt-out, access, and deletion requests).',
+            'Copyright & trademark safety matters daily for interns: never pull random images from Google Images for blogs or ads! Use properly licensed stock (Unsplash/Pexels commercial terms, Canva licensed assets) or original photos/designs, and verify attribution rules.',
+          ],
+          importantTerminology: [
+            { term: 'PII (Personally Identifiable Information)', definition: 'Any data that can identify a person: name, email, phone number, IP address, home address, or order history.' },
+            { term: 'Explicit Opt-In Consent', definition: 'Clear, affirmative user action (unchecked box or active signup) agreeing to receive marketing messages.' },
+            { term: 'Consent Management Platform (CMP)', definition: 'Cookie banner system letting visitors accept, reject, or customize analytics/ad tracking scripts.' },
+            { term: 'GDPR / CCPA / DPDP', definition: 'Major data protection laws (EU/UK, California, India) establishing user privacy rights and consent obligations.' },
+            { term: 'Google Consent Mode', definition: 'Mechanism communicating a userâ€™s cookie consent status to Google tags so tracking adapts respectfully.' },
+          ],
+          howItWorks: [
+            'Review every campaign asset before launch against a 6-point checklist (Claims, Disclosures, Copyright, Consent, Unsubscribe, Privacy Link).',
+            'Verify websites carry an accurate Privacy Policy explaining analytics, pixels, forms, and contact rights.',
+            'Collect email subscribers strictly via permission-based formsâ€”never pre-checked boxes or purchased lists.',
+            'Restrict access to exported lead CSVs and delete old unused PII files regularly.',
+            'Never upload real customer emails, phone numbers, or confidential client financials into free public AI prompts.',
+          ],
+          whyBusinessesUseIt: [
+            'Protects brand reputation, email domain deliverability, and ad account standing.',
+            'Avoids regulatory fines, chargebacks, and copyright takedown notices.',
+            'Builds customer trustâ€”people share data willingly with respectful brands.',
+          ],
+          typesAndCategories: [
+            { name: 'Ad & Endorsement Compliance', description: 'Truthful claims, #ad tags, healthcare/finance disclaimers, Meta/Google policy compliance.', example: 'No "guaranteed 100% cure" or fake before/after promises.' },
+            { name: 'Email & Anti-Spam Laws', description: 'CAN-SPAM, GDPR, CASL consent, truthful subjects, and instant unsubscribe.', example: 'Working unsubscribe link + company physical address in every email footer.' },
+            { name: 'Data & Cookie Privacy', description: 'CMP banners, PII hygiene, Consent Mode, and deletion handling.', example: 'Honoring "Reject Non-Essential Cookies" without blocking site content.' },
+          ],
+          realWorldExamples: [
+            {
+              brandOrScenario: 'Simulated Pre-Launch Compliance Catch',
+              context: 'An intern drafted an ad using a Google Images photo, claimed "Guaranteed #1 Results in 7 Days", and pasted 200 leads into a public AI tool for summarization.',
+              outcome: 'Catching all 3 issues before launch prevents copyright claims, false-advertising violations, and unauthorized PII exposure.',
+              isSimulated: true,
+            },
+          ],
+          professionalUseCases: [
+            'Running pre-flight compliance checks on ads, landing pages, creator posts, and newsletters.',
+            'Managing opt-out suppression lists cleanly across CRM and email platforms.',
+            'Writing plain-English form microcopy ("Weâ€™ll email you once a week. Unsubscribe anytime.").',
+          ],
+          toolsRequired: [
+            { name: 'Unsplash / Pexels / Canva Licensed Library', cost: 'Free', purpose: 'Copyright-safe visuals (always verify license notes).' },
+            { name: 'Google Docs Checklist', cost: 'Free', purpose: 'Standardized pre-launch compliance sign-off template.' },
+          ],
+          toolTutorials: [
+            {
+              toolName: '6-Point Pre-Launch Compliance Audit',
+              costType: 'Free',
+              requiresLiveAccount: false,
+              steps: [
+                'Truthful Claims: Remove absolute guarantees ("guaranteed ROI", "instant cure") unless substantiable.',
+                'Disclosures: Confirm #ad / Paid Partnership appears clearly on sponsored creator/affiliate content.',
+                'Copyright: Verify every photo, font, music track, and quote is licensed for commercial marketing.',
+                'Consent: Check lead forms use unchecked opt-in boxes + link to Privacy Policy.',
+                'Email Footer: Verify working 1-click unsubscribe + sender identity + postal address.',
+                'AI/PII Check: Confirm zero real customer PII was pasted into unapproved public AI chats.',
+              ],
+              outputPreview: 'Status: 5/6 Passed | Flagged: Stock music track lacked commercial ad license â†’ Replaced with licensed audio.',
+            },
+          ],
+          practicalDemonstration: {
+            title: 'Compliant vs Non-Compliant Lead Form Copy',
+            scenario: 'Rewriting an aggressive B2B popup form.',
+            steps: [
+              'Non-compliant: Pre-checked "Send me partner promos" box, no privacy link, vague promise.',
+              'Compliant: Unchecked optional checkbox for weekly marketing emails, clear "Download Guide" fulfillment, linked Privacy Policy, clear unsubscribe promise.',
+            ],
+            sampleOutput: 'Result: Cleaner list quality, lower spam complaints, and respectful first impression.',
+          },
+          handsOnAssignment: {
+            title: 'Run a 6-Point Compliance & Privacy Audit on a Live Brand Funnel',
+            instructions: [
+              'Pick a public brandâ€™s website, signup form, and one sponsored creator post.',
+              'Evaluate Privacy Policy visibility, cookie banner clarity (equal Accept/Reject?), form consent microcopy, image licensing notes, and #ad disclosure.',
+              'Write 3 practical fixes prioritized by risk.',
+            ],
+            deliverable: '1-page Compliance & Privacy Audit Report (educational review).',
+            estimatedMinutes: 30,
+          },
+          expectedPracticalOutput: 'Evidence-backed audit table identifying consent, disclosure, and claim risks safely.',
+          commonMistakes: [
+            'Scraping LinkedIn/web emails or buying lists for cold promotional blasts.',
+            'Grabbing copyrighted celebrity photos or trending songs directly into paid ads.',
+            'Pasting raw client CSVs containing names, emails, or revenue into public AI tools.',
+            'Using "Accept All" bright buttons while hiding "Reject" behind 3 menus (dark pattern).',
+          ],
+          bestPractices: [
+            'Practice data minimization: donâ€™t collect birthdates or phone numbers if you donâ€™t need them.',
+            'Keep commercial music/image license receipts in a shared campaign Drive folder.',
+            'Anonymize datasets before using AI assistants to draft spreadsheet formulas or summaries.',
+            'Escalate regulated claims (medical, legal, financial) to legal/compliance review.',
+          ],
+          interviewQuestions: [
+            { question: 'What should a marketer NEVER paste into a free public AI tool?', sampleAnswer: 'Customer PII (names, emails, phones, addresses), passwords/API keys, confidential client financials, unpublished M&A/product plans, or copyrighted paid assets without permission.' },
+            { question: 'Why should marketers never buy email lists?', sampleAnswer: 'Purchased lists violate consent/anti-spam rules in many jurisdictions, suffer high bounce and spam complaint rates, burn your sending domain reputation, and can get Mailchimp/HubSpot accounts banned.' },
+          ],
+          faqs: [
+            { question: 'Can I use images found on Google Search in commercial ads?', answer: 'Noâ€”Google Search only indexes images; most are copyrighted. Always use properly licensed libraries, original visuals, or explicit Creative Commons commercial-safe assets.' },
+            { question: 'Does this course replace a lawyer?', answer: 'Noâ€”always consult qualified legal counsel for jurisdiction-specific privacy, healthcare, financial, or tax compliance decisions.' },
+          ],
+          lessonSummary: 'Ethical marketers protect audiences and employers by verifying truthful claims, #ad disclosures, commercial asset licenses, opt-in consent, unsubscribe access, and safe PII handling.',
+          qaItems: buildSixCategoryQA('sup3-c3-l1', 'Digital marketing compliance and privacy', {
+            basic: { q: 'What is PII in digital marketing?', a: 'Personally Identifiable Informationâ€”data identifying an individual such as name, email, phone, address, or IP.', ex: 'Must be handled securely with minimal access.', rw: 'Exported webinar attendee CSVs containing email and phone fields.', why: 'Unauthorized exposure triggers privacy breaches and legal liability.' },
+            intermediate: { q: 'What three items belong in every promotional email footer for anti-spam compliance?', a: 'Accurate sender/business identity, a valid postal address (where required e.g. CAN-SPAM), and a clear working unsubscribe link.', ex: 'Honors recipient choice and protects deliverability.', rw: 'Hiding unsubscribe links causes recipients to hit "Report Spam" instead.', why: 'High spam complaints destroy inbox placement.' },
+            advanced: { q: 'Why do privacy-conscious sites use Google Consent Mode with a CMP?', a: 'To dynamically adjust analytics/advertising tag behavior based on each visitorâ€™s recorded consent choice.', ex: 'Respects GDPR/ePrivacy rules while maintaining aggregated consented measurement.', rw: 'If a visitor declines ad cookies, ad personalization signals stay disabled.', why: 'Aligns measurement cleanly with legal user choices.' },
+            scenario: { q: 'A teammate downloads 1,000 customer rows and wants to paste them into ChatGPT to "segment buyers". What do you advise?', a: 'Stop and anonymize firstâ€”strip names, emails, phones, and IDs, replacing them with dummy IDs like C001â€”or use approved internal/enterprise data tools.', ex: 'Prevents leaking real customer PII to third-party servers.', rw: 'Analyzing purchase frequency by anonymous row ID achieves the same insight safely.', why: 'Protects customer privacy and company compliance.' },
+            interview: { q: 'What is a "dark pattern" on a cookie banner or checkout page?', a: 'Manipulative UI design pushing users into choices they didnâ€™t intendâ€”such as pre-checked add-ons, hidden unsubscribe links, or hard-to-find Reject buttons.', ex: 'Regulators increasingly ban and penalize deceptive UX.', rw: 'Offering clear equal "Accept All" and "Reject Non-Essential" buttons builds trust.', why: 'Transparent UX is both ethical and legally safer.' },
+            faq: { q: 'Are trending TikTok/Instagram sounds automatically safe for paid brand ads?', a: 'Noâ€”commercial business accounts and paid ads require commercially cleared music licenses (such as Meta Sound Collection or licensed libraries).', ex: 'Using copyrighted pop music in paid ads risks takedowns or copyright claims.', rw: 'Always verify the platformâ€™s commercial music library.', why: 'Personal-use music licenses rarely cover advertising.' },
+          }),
+        }),
+      ],
+    },
+  ],
+  assignments: [
+    {
+      id: 'a-sup3-1',
+      moduleId: 'sup-brand-psych',
+      title: 'Positioning Charter, 70/20/10 Budget & Compliance Audit',
+      objective: 'Combine differentiated brand positioning, realistic budget pacing math, and a 6-point pre-launch compliance checklist into one executive packet.',
+      businessScenario: 'Simulated mid-market wellness coaching startup preparing a $5,000 quarterly launch while avoiding misleading health claims.',
+      skillsToLearn: ['Brand Positioning', 'Perceptual Mapping', 'Budget Pacing', 'Compliance Auditing'],
+      requiredTools: [
+        { name: 'Google Docs / Slides', cost: 'Free' },
+        { name: 'Google Sheets', cost: 'Free' },
+        { name: 'Canva', cost: 'Freemium' },
+      ],
+      requiredResources: ['5 real competitor websites for positioning comparison', 'Simulated $5,000 quarterly budget'],
+      stepByStepInstructions: [
+        'Write a 4-part Positioning Statement and draw a 2Ã—2 perceptual map with 5 competitors.',
+        'List 3 ethical psychology refinements for a landing page (flagging any dark pattern to avoid).',
+        'Build a Google Sheets $5,000 budget tracker using 70/20/10 split + live pacing % formulas.',
+        'Complete a 6-point compliance & privacy sign-off covering claims, disclosures, assets, consent, footer, and PII safety.',
+      ],
+      expectedOutput: 'Executive strategy packet (doc/deck + pacing spreadsheet).',
+      exampleOutput: '2Ã—2 Map | 3 Ethical UX tweaks | $3,500 / $1,000 / $500 pacing sheet | 6/6 Compliance Audit.',
+      submissionRequirements: ['Label all financial projections as simulated', 'Note that legal review is required for regulated claims', 'Include zero copyrighted uncredited assets'],
+      evaluationCriteria: ['Differentiated non-generic positioning', 'Accurate pacing math', 'Thorough ethical compliance review'],
+      evaluationChecklist: [
+        'Perceptual map uses meaningful buyer axes',
+        'Includes Working vs Non-Working spend split',
+        'Zero fake urgency / dark patterns suggested',
+        'Explicit PII safety guideline included',
+      ],
+      commonMistakes: ['Generic "best quality" slogans', 'Ignoring non-working creative/tool costs', 'Overlooking commercial asset licenses'],
+      isFinalDeliverable: true,
+      estimatedHours: 2.5,
+    },
+  ],
+  examQuestionIds: [],
+};

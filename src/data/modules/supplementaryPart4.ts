@@ -1,0 +1,340 @@
+﻿import { Module } from '../../types/lms';
+import { buildLesson, buildSixCategoryQA } from '../contentHelpers';
+
+export const supCareerAgency: Module = {
+  id: 'sup-career-agency',
+  number: 14,
+  code: 'SUP-04',
+  title: 'Project Management, Client Communication & Freelancing',
+  shortTitle: 'PM, Clients & Freelance',
+  description:
+    'Optional specialist track separate from the 120-hour core course. Turn technical marketing knowledge into reliable execution with marketing project management, executive client communication, and ethical freelancing fundamentals.',
+  durationHours: 3,
+  theoryHours: 0.75,
+  practicalHours: 2.25,
+  difficulty: 'beginner',
+  skillKey: 'client_freelance',
+  finalDeliverableTitle: 'Client Onboarding Kit, Proposal & Weekly Status Template',
+  isSupplementary: true,
+  accentColor: '#475569',
+  tools: [
+    { name: 'Trello / Notion / Asana (Free)', cost: 'Freemium', note: 'Kanban boards, campaign owners, deadlines, and QA checklists.' },
+    { name: 'Google Docs / Slides', cost: 'Free', note: 'Proposals, scope of work (SOW), and monthly executive reports.' },
+    { name: 'Google Sheets', cost: 'Free', note: 'Simple invoicing tracker, hours log, and deliverables calendar.' },
+  ],
+  chapters: [
+    {
+      id: 'sup4-c1',
+      moduleId: 'sup-career-agency',
+      number: 1,
+      title: 'Marketing Project Management & Client Communication',
+      description: 'Deliver campaigns on time, run clean QA checklists, manage expectations, and write concise stakeholder updates.',
+      estimatedHours: 1.5,
+      topicsCovered: ['Marketing project management', 'Client communication'],
+      lessons: [
+        buildLesson({
+          id: 'sup4-c1-l1',
+          moduleId: 'sup-career-agency',
+          chapterId: 'sup4-c1',
+          title: 'Marketing project management & Client communication',
+          durationMinutes: 45,
+          level: 'beginner',
+          isSupplementary: true,
+          introduction:
+            'Many talented junior marketers struggle not with SEO or Meta Ads, but with missed deadlines, unclear updates, and awkward stakeholder conversations. Clear project management and calm client communication are the fastest multipliers for promotions and renewals.',
+          learningObjectives: [
+            'Run campaigns using Kanban stages (Backlog â†’ In Progress â†’ Review/QA â†’ Scheduled â†’ Live â†’ Reported).',
+            'Assign clear single owners and realistic dates (RACI-lite mindset) to eliminate dropped tasks.',
+            'Write crisp weekly status updates using the Progress â†’ Metrics â†’ Blockers â†’ Next Week format.',
+            'Handle difficult client scenarios (unrealistic timelines, scope creep, dips in performance) professionally.',
+          ],
+          meaningAndDefinition:
+            'Marketing project management coordinates briefs, tasks, dependencies, creative approvals, QA checks, and deadlines to ship campaigns reliably. Client communication translates marketing activity and analytics into clear, honest business language that builds stakeholder trust.',
+          detailedExplanation: [
+            'Every campaign involves hidden dependencies: you cannot launch ads before landing pages are QA-tested, tracking pixels fire cleanly, legal approves disclaimers, and stakeholders sign off on copy. Visual Kanban boards (Backlog â†’ Briefing â†’ Draft â†’ QA/Approval â†’ Live â†’ Post-Mortem) stop surprises before launch day.',
+            'Clients and founders do not want 40-slide dumps of jargon like "CPM rose 12% due to auction density shift." They want 3 plain-English answers: (1) What happened to business outcomes this week? (2) Why did it happen? (3) Exactly what are we doing next weekâ€”and do we need anything from you?',
+            'When performance dips, NEVER hide bad news or wait until month-end. Flag anomalies proactively with root-cause hypotheses and a concrete fix plan. Early transparency builds far more trust than excuses.',
+          ],
+          importantTerminology: [
+            { term: 'Kanban Board', definition: 'Visual workflow columns tracking each deliverable from idea through QA to completion.' },
+            { term: 'Scope Creep', definition: 'Unplanned extra requests added outside the agreed project scope without updating timeline or budget.' },
+            { term: 'QA (Quality Assurance) Checklist', definition: 'Final pre-launch check verifying links, UTMs, mobile layout, spelling, tracking, and budgets.' },
+            { term: 'RACI (Responsible / Accountable)', definition: 'Clarifying exactly one owner who executes a task (R) and one who approves/owns the outcome (A).' },
+            { term: 'BLUF (Bottom Line Up Front)', definition: 'Starting emails and reports with the key takeaway/decision before supporting details.' },
+          ],
+          howItWorks: [
+            'Convert every approved brief into dated Kanban cards with ONE single owner per card.',
+            'Build in a 48-hour buffer for stakeholder review + pre-launch QA testing.',
+            'Send a consistent 5-minute weekly Loom or bullet-point email every Friday using BLUF structure.',
+            'Track change requests in writing to avoid quiet scope creep.',
+          ],
+          whyBusinessesUseIt: [
+            'Dramatically reduces broken links, wrong ad budgets, and missed launch dates.',
+            'Saves managers hours of chasing status updates in chat threads.',
+            'Turns one-off interns and freelancers into indispensable trusted partners.',
+          ],
+          typesAndCategories: [
+            { name: 'Sprint / Campaign Boards', description: 'Short 2â€“4 week launch execution boards.', example: 'Black Friday / Diwali promo Kanban board.' },
+            { name: 'Editorial Pipelines', description: 'Recurring weekly SEO blog / social post tracker.', example: 'Idea â†’ Brief â†’ Draft â†’ Edit â†’ Design â†’ Scheduled.' },
+            { name: 'Executive Reporting Cadence', description: 'Weekly snapshot email + monthly deep-dive strategy call.', example: 'Friday bullet email + 1st-Tuesday review call.' },
+          ],
+          realWorldExamples: [
+            {
+              brandOrScenario: 'Simulated Scope Creep Conversation',
+              context: 'A client on an SEO-only plan asks casually on WhatsApp: "Can you also manage our Instagram Reels this week?"',
+              outcome: 'Polite professional response welcomes the idea, clarifies it sits outside current scope, and offers a clean quote/add-on option or timeline swap.',
+              isSimulated: true,
+            },
+          ],
+          professionalUseCases: [
+            'Managing multi-channel launch checklists inside agencies or in-house teams.',
+            'Leading calm monthly client reporting presentations.',
+            'Documenting meeting notes and action items within 2 hours of every call.',
+          ],
+          toolsRequired: [
+            { name: 'Trello / Notion / Asana (Free)', cost: 'Freemium', purpose: 'Campaign Kanban boards and checklists.' },
+            { name: 'Google Docs', cost: 'Free', purpose: 'Meeting recap notes and weekly BLUF update templates.' },
+          ],
+          toolTutorials: [
+            {
+              toolName: 'Weekly BLUF Client Update Template',
+              costType: 'Free',
+              requiresLiveAccount: false,
+              steps: [
+                'Subject: [Brand] Weekly Marketing Update â€“ [Date].',
+                '1. Bottom Line (2 lines max): Biggest win or alert this week.',
+                '2. Completed This Week: 3â€“4 short bullet deliverables with links.',
+                '3. Key Numbers (vs Goal/Last Week): Leads/Clicks/Spend (never invent data).',
+                '4. Needs From You: Specific approvals/assets + deadline.',
+                '5. Next Weekâ€™s Priorities: Top 3 actions.',
+              ],
+              outputPreview: 'Subject: Brand Weekly Update â€“ Fri | Bottom Line: 18 qualified leads (+3 vs last week). Need: Approval on 3 ad headlines by Mon 2pm.',
+            },
+          ],
+          practicalDemonstration: {
+            title: 'De-Escalating an Unrealistic Client Deadline',
+            scenario: 'Manager asks on Thursday at 4pm to launch a full Google Ads + Landing Page campaign Friday morning.',
+            steps: [
+              'Stay calm and acknowledge the business urgency.',
+              'Share clear realistic constraints (tracking QA, landing page mobile test, ad policy review take time).',
+              'Offer 2 constructive options: A) Ship a focused minimal MVP page + Search campaign carefully by Monday, or B) Run a social announcement Friday while completing full QA for Monday.',
+            ],
+            sampleOutput: 'Replacing "No, impossible" with "Here are two reliable options and trade-offs" earns executive respect.',
+          },
+          handsOnAssignment: {
+            title: 'Build a Launch Kanban Board & Weekly Update Email',
+            instructions: [
+              'Create a 5-column Kanban layout (in Trello/Notion/Sheets) for a 14-day product or webinar launch with 10 dated tasks, single owners, and QA steps.',
+              'Write one sample Friday BLUF weekly update email (clearly marking numbers as placeholder/simulated).',
+              'Draft a polite 4-sentence reply handling a client asking for out-of-scope work.',
+            ],
+            deliverable: 'Kanban template screenshot/link + 2 communication email scripts.',
+            estimatedMinutes: 30,
+          },
+          expectedPracticalOutput: 'Reusable agency-grade project workflow and calm client reply templates.',
+          commonMistakes: [
+            'Assigning "Everyone" to a taskâ€”which guarantees nobody feels accountable.',
+            'Sending messy 8-paragraph emails burying urgent approval requests at the bottom.',
+            'Waiting until the end of the month to report a broken form or sudden CPA spike.',
+          ],
+          bestPractices: [
+            'Send brief written action items after every meeting (Who does What by When).',
+            'Keep a reusable 10-point Pre-Launch QA Checklist on every campaign card.',
+            'Put decisions and approval requests right at the top (BLUF).',
+          ],
+          interviewQuestions: [
+            { question: 'How do you handle a client who wants to add extra work outside the agreed scope?', sampleAnswer: 'Respond enthusiastically without saying a blunt noâ€”acknowledge the idea, clarify the current agreed scope, and present options: swap an existing lower-priority task or add it with an updated timeline and quote.' },
+            { question: 'How do you communicate a week where campaign performance dipped?', sampleAnswer: 'Lead honestly with the numbers, share verified observations (not guesses), outline the exact diagnostic/fix plan already underway, and set a date for the next checkpoint.' },
+          ],
+          faqs: [
+            { question: 'Which project management tool should beginners learn first?', answer: 'Pick any free Kanban tool like Trello, Notion, or Asanaâ€”the core habit (clear stages, single owner, due date, QA checklist) transfers cleanly across all of them.' },
+          ],
+          lessonSummary: 'Reliable execution depends on visible Kanban workflows, single-owner accountability, thorough QA checklists, BLUF executive updates, and calm, transparent expectation management.',
+          qaItems: buildSixCategoryQA('sup4-c1-l1', 'Marketing project management and client communication', {
+            basic: { q: 'What does BLUF stand for in business communication?', a: 'Bottom Line Up Front.', ex: 'Busy founders and managers scan emails quickly for decisions and key outcomes.', rw: 'Opening an email with "Action needed by Monday: approve final ad copy."', why: 'Saves reader time and speeds up approvals.' },
+            intermediate: { q: 'What is scope creep?', a: 'Gradual addition of unapproved extra tasks outside the original contract or brief without adjusting fees or deadlines.', ex: 'Leads to burnout, missed core deadlines, and unprofitable projects.', rw: 'An SEO retainer informally absorbing daily graphic design requests.', why: 'Protecting scope keeps quality and expectations healthy.' },
+            advanced: { q: 'Why assign ONE Accountable owner per campaign task instead of a shared team label?', a: 'Clear single ownership prevents bystander effect where everyone assumes someone else handled QA or launch.', ex: 'Multiple people can contribute, yet one named person verifies completion.', rw: 'Assigning "UTM QA: Priya (Due Thu 3pm)" instead of "Marketing Team".', why: 'Eliminates dropped handoffs on launch day.' },
+            scenario: { q: 'You discover a broken landing page form after spending $250 in clicks over the weekend. What do you do first?', a: 'Pause paid traffic immediately, fix/test the form end-to-end, then proactively inform your manager/client with exact impact, root cause, fix verification, and prevention checklist.', ex: 'Speed + honesty beats defensiveness every time.', rw: 'Adding mandatory live test-submission to the Pre-Launch QA card prevents recurrence.', why: 'Stops financial bleed and builds long-term integrity.' },
+            interview: { q: 'How do you keep a monthly client call under 30 minutes and actually useful?', a: 'Send the concise dashboard 24 hours ahead, spend 5 minutes on KPIs vs goal, 15 minutes on key insights & next monthâ€™s priorities, and 5 minutes confirming approvals.', ex: 'Avoids reading every spreadsheet cell aloud.', rw: 'Ending with written owner + date action items keeps momentum high.', why: 'Focuses stakeholders on decisions, not raw tables.' },
+            faq: { q: 'Should I admit when I donâ€™t know the answer to a client question?', a: 'Yesâ€”say "Great question; I want to verify the data accurately and follow up by 5pm today" rather than guessing.', ex: 'Guessing destroys trust faster than checking properly.', rw: 'Senior executives respect accurate verification over improvisation.', why: 'Credibility comes from rigor and reliability.' },
+          }),
+        }),
+      ],
+    },
+    {
+      id: 'sup4-c2',
+      moduleId: 'sup-career-agency',
+      number: 2,
+      title: 'Freelancing Fundamentals for Digital Marketers',
+      description: 'Package beginner-friendly services ethically, price sustainably, write clean proposals/SOWs, and win first clients safely.',
+      estimatedHours: 1.5,
+      topicsCovered: ['Freelancing fundamentals'],
+      lessons: [
+        buildLesson({
+          id: 'sup4-c2-l1',
+          moduleId: 'sup-career-agency',
+          chapterId: 'sup4-c2',
+          title: 'Freelancing fundamentals',
+          durationMinutes: 45,
+          level: 'beginner',
+          isSupplementary: true,
+          introduction:
+            'Whether you want side-income alongside studies, full-time independent consulting, or stronger commercial judgment for agency jobs, freelancing teaches you how businesses buy marketing outcomes. Start small, deliver honest work, and protect both sides with clear written scopes.',
+          learningObjectives: [
+            'Package focused, beginner-friendly services (e.g., SEO mini-audit, GBP setup, 30-day content calendar) instead of vague "all digital marketing".',
+            'Understand pricing models: Hourly, Fixed-Project, and Monthly Retainer (plus avoiding underpricing traps).',
+            'Draft a clean 1-page Proposal + Scope of Work (deliverables, revisions, payment milestones, exclusions).',
+            'Win first clients ethically using portfolio proof, warm outreach, and clearly labeled sample audits.',
+          ],
+          meaningAndDefinition:
+            'Freelancing is operating independently to deliver scoped marketing services to businesses on a project or retainer basisâ€”combining craft execution with client acquisition, scoping, contracts, invoicing, and relationship management.',
+          detailedExplanation: [
+            'New freelancers struggle when their pitch says "I do SEO, Ads, Social, Email, Websites, and Video!" Buyers trust specialists more than vague generalists. Pick one sharp entry offer that solves an obvious painâ€”such as "Local Google Business Profile + On-Page SEO Audit" or "30-Day Instagram Content Plan & 10 Templates".',
+            'Protect yourself and your client with a simple written Scope of Work (SOW) before starting: list exact deliverables, revision rounds (e.g., 2 rounds included), client responsibilities (brand logo, site access, timely feedback), payment schedule (commonly 50% upfront / 50% on delivery for fixed projects), and what is explicitly NOT included.',
+            'Integrity rule: never fake client testimonials or invent metrics to land your first gig. Instead, show honest, thoughtfully built portfolio case studies clearly labeled "Simulated" or offer a concise 5-minute personalized audit video highlighting 3 genuine quick wins for a local business.',
+          ],
+          importantTerminology: [
+            { term: 'Scope of Work (SOW)', definition: 'Written agreement specifying deliverables, timelines, revision limits, responsibilities, and exclusions.' },
+            { term: 'Fixed-Fee Project', definition: 'One flat price for a clearly bounded deliverable (e.g., SEO Audit or Landing Page copy).' },
+            { term: 'Monthly Retainer', definition: 'Recurring monthly fee for ongoing execution (e.g., weekly reporting, content, or SEO upkeep).' },
+            { term: 'Revision Cap', definition: 'Maximum included feedback rounds (e.g., 2 revisions) preventing endless redesign loops.' },
+            { term: '50/50 Milestone Split', definition: 'Standard beginner payment term: 50% deposit before kickoff, 50% upon approved delivery.' },
+          ],
+          howItWorks: [
+            'Choose 1 focused starter service matched to your strongest portfolio deliverable.',
+            'Prepare 2â€“3 proof samples (label simulated practice work transparently).',
+            'Send concise personalized outreach showing 2 genuine helpful observationsâ€”no copy-paste spam.',
+            'Run a 20-minute discovery call focused 70% on listening to their business goals and bottlenecks.',
+            'Send a 1-page proposal + SOW with deposit terms, kick off smoothly, and over-communicate progress.',
+          ],
+          whyBusinessesUseIt: [
+            'Small businesses hire freelancers for flexible, specialized skills without full-time payroll.',
+            'Freelancing builds real-world portfolio results, negotiation confidence, and business acumen fast.',
+          ],
+          typesAndCategories: [
+            { name: 'Productized Audit Offer', description: 'Fixed-scope diagnostic opening the door to bigger retainers.', example: '5-day Website SEO & Speed Audit PDF + 20-min call.' },
+            { name: 'Project Deliverable', description: 'One-time asset pack with clear finish line.', example: 'Landing page wireframe + copy + 3 ad variations.' },
+            { name: 'Ongoing Retainer', description: 'Predictable monthly recurring optimization & reporting.', example: 'Monthly GA4 reporting + 2 SEO blog articles.' },
+          ],
+          realWorldExamples: [
+            {
+              brandOrScenario: 'Simulated First Freelance Client Path',
+              context: 'Instead of bidding on crowded $5 job boards, a beginner created a crisp Local Bakery SEO sample audit and recorded a 3-minute polite walkthrough for 10 nearby cafes with incomplete Google Business Profiles.',
+              outcome: 'Demonstrating genuine homework before pitching earns far higher reply rates than generic "Need digital marketing?" DMs.',
+              isSimulated: true,
+            },
+          ],
+          professionalUseCases: [
+            'Transitioning from academy portfolio into paid internships or side-client projects.',
+            'Pricing freelance proposals clearly without scope creep.',
+            'Managing tax-ready invoice tracking in Google Sheets.',
+          ],
+          toolsRequired: [
+            { name: 'Google Docs / Slides', cost: 'Free', purpose: '1-page proposal, SOW template, and invoice layout.' },
+            { name: 'Google Sheets', cost: 'Free', purpose: 'Client outreach pipeline and income/expense log.' },
+          ],
+          toolTutorials: [
+            {
+              toolName: '1-Page Freelance Proposal & SOW Structure',
+              costType: 'Free',
+              requiresLiveAccount: false,
+              steps: [
+                'Header: Client Name, Project Title, Date, Proposal Validity (e.g., 14 days).',
+                '1. Business Goal (in the clientâ€™s own words from the call).',
+                '2. Exact Deliverables & Timeline (bullet list with quantities).',
+                '3. Out of Scope / Exclusions (e.g., paid ad spend paid directly by client, web dev edits).',
+                '4. Revisions & Feedback SLA (2 rounds included; client replies within 3 business days).',
+                '5. Investment & Payment Terms (50% deposit to start, 50% upon delivery).',
+              ],
+              outputPreview: 'Clean 1-page PDF proposal removes ambiguity and makes saying "Yes" easy and safe.',
+            },
+          ],
+          practicalDemonstration: {
+            title: 'Personalized Value-First Outreach Message',
+            scenario: 'Reaching out to a local yoga studio whose Google Business Profile has no website link or class schedule.',
+            steps: [
+              'Open with specific genuine compliment/observation (proves itâ€™s not mass spam).',
+              'Point out 2 quick concrete fixes they can use even without hiring you.',
+              'Offer a low-pressure 10-minute chat or ask if theyâ€™d like a short checklistâ€”never hard-sell.',
+            ],
+            sampleOutput: 'Short 6-line human email/DM offering real value before asking for time.',
+          },
+          handsOnAssignment: {
+            title: 'Build Your Freelance Starter Offer & 1-Page Proposal',
+            instructions: [
+              'Define 1 focused starter service (e.g., SEO Audit, 30-Day Social Plan, GA4/UTM Setup) with exact deliverables and timeline.',
+              'Draft a complete 1-page Proposal + SOW including 2-revision limit, exclusions, and payment milestones.',
+              'Write 1 personalized, spam-free outreach message referencing real observations for a sample business.',
+            ],
+            deliverable: 'Service sheet + 1-page SOW proposal + outreach script.',
+            estimatedMinutes: 35,
+          },
+          expectedPracticalOutput: 'Ready-to-send freelance launch kit grounded in honest scoping and ethics.',
+          commonMistakes: [
+            'Pitching 10 unrelated services in one message instead of 1 clear outcome.',
+            'Starting work before receiving written scope sign-off and deposit.',
+            'Promising "guaranteed rankings/sales" you cannot legally or algorithmically control.',
+            'Skipping invoices, records, or client tax obligations (always track locally).',
+          ],
+          bestPractices: [
+            'Keep ad spend billed directly to the clientâ€™s own ad accountâ€”never float their spend on your personal card.',
+            'Build revision caps and clear approval timelines into every agreement.',
+            'Always own your ethics: label simulated portfolio work honestly.',
+          ],
+          interviewQuestions: [
+            { question: 'Why should ad spend always stay on the clientâ€™s own billing account?', sampleAnswer: 'Protects transparency (client sees exact platform invoices), ensures the client retains ownership of their ad history/data, and eliminates financial/tax liability for the freelancer or agency.' },
+            { question: 'How do you price a freelance project safely as a beginner?', sampleAnswer: 'Estimate realistic total hours (including meetings, revisions, and QA), multiply by a sustainable target hourly rate, add a 15â€“20% contingency buffer, and present it as a clear fixed-fee tied to bounded deliverables.' },
+          ],
+          faqs: [
+            { question: 'Can I freelance without prior paid clients?', answer: 'Yesâ€”start with honest, high-quality portfolio case studies (clearly labeled simulated) or offer one well-scoped discounted pilot project in exchange for verified feedback and portfolio permission.' },
+            { question: 'Should freelancers use contracts even with friends?', answer: 'Yesâ€”a friendly 1-page written scope protects the relationship by keeping expectations crystal clear.' },
+          ],
+          lessonSummary: 'Successful freelancing pairs a focused starter offer and transparent portfolio proof with clear written SOWs, safe billing practices, revision limits, and value-first client outreach.',
+          qaItems: buildSixCategoryQA('sup4-c2-l1', 'Freelancing fundamentals', {
+            basic: { q: 'What is a Scope of Work (SOW)?', a: 'A written document defining exact deliverables, quantities, timeline, revision caps, payment terms, and exclusions.', ex: 'Prevents misunderstandings before work begins.', rw: 'Listing "1 SEO Audit PDF + 10 keyword opportunities + 20-min review call (2 revisions included)".', why: 'Clarity protects both client and freelancer.' },
+            intermediate: { q: 'Compare Fixed-Fee Project vs Monthly Retainer.', a: 'Fixed-Fee pays once for a bounded deliverable; Retainer pays recurring monthly for ongoing execution/optimization.', ex: 'Audits work best fixed-fee; continuous SEO/social management suits retainers.', rw: 'Start clients with a fixed-fee audit, then invite strong fits onto a retainer.', why: 'Matches billing model to the nature of the work.' },
+            advanced: { q: 'Why should a freelancer NEVER put a clientâ€™s ad spend on their own credit card?', a: 'Creates payment-default risk, confuses taxable revenue with pass-through spend, and denies the client transparent ownership of ad history.', ex: 'Always have clients link their own billing inside their owned ad account.', rw: 'Add freelancer as "Advertiser/Admin" partner access instead.', why: 'Clean account governance protects both parties.' },
+            scenario: { q: 'A prospective client demands "Guarantee me 50 paying clients next month or donâ€™t bother." How do you answer?', a: 'Decline politely and honestlyâ€”explain no ethical marketer guarantees exact sales because product, pricing, sales closing, and auctions vary. Offer transparent milestones, tracking, and proven processes instead.', ex: 'Chasing guaranteed-outcome clients leads to painful disputes.', rw: 'Healthy clients value rigor and honest forecasts.', why: 'Integrity protects reputation and sanity.' },
+            interview: { q: 'What makes a cold outreach email get replies instead of landing in trash?', a: 'Short length (under 100 words), specific proof you actually looked at their business, 1â€“2 genuine helpful observations, and a low-friction next step.', ex: 'Personal value cuts through generic copy-paste pitch spam.', rw: 'Pointing out a broken mobile booking link beats sending a 5-paragraph resume.', why: 'Relevance earns attention immediately.' },
+            faq: { q: 'How many revision rounds should a beginner proposal include?', a: 'Typically 2 included rounds of consolidated feedback, with extra rounds billed hourly or quoted separately.', ex: 'Keeps timelines predictable and encourages thoughtful client reviews.', rw: 'Prevents endless "tiny tweak #14" loops.', why: 'Bounded revisions keep projects profitable.' },
+          }),
+        }),
+      ],
+    },
+  ],
+  assignments: [
+    {
+      id: 'a-sup4-1',
+      moduleId: 'sup-career-agency',
+      title: 'Freelance & Agency Client Readiness Kit',
+      objective: 'Assemble a reusable Kanban launch board, BLUF weekly status email, scope-creep response script, and 1-page freelance proposal/SOW.',
+      businessScenario: 'Preparing to onboard your very first internship manager or paid freelance client with agency-level professionalism.',
+      skillsToLearn: ['Kanban Workflow', 'BLUF Reporting', 'Scope Protection', 'Proposal Writing', 'Ethical Outreach'],
+      requiredTools: [
+        { name: 'Trello / Notion Free / Google Sheets', cost: 'Free' },
+        { name: 'Google Docs', cost: 'Free' },
+      ],
+      requiredResources: ['Your strongest existing portfolio project link/summary'],
+      stepByStepInstructions: [
+        'Build a 10-task, 5-column launch Kanban board with single owners, due dates, and a QA checklist card.',
+        'Write a sample Friday BLUF weekly client report (label metrics clearly as illustrative).',
+        'Draft a 1-page Proposal + SOW for 1 focused beginner service (with 2-revision cap, exclusions, 50/50 split, and direct client ad-billing clause).',
+        'Write 1 personalized, non-spam outreach message referencing a real public business observation.',
+      ],
+      expectedOutput: 'Complete client-ready operations & freelance starter packet.',
+      exampleOutput: 'Kanban link/screenshot + BLUF email + Scope-creep reply + 1-page SOW PDF + Outreach script.',
+      submissionRequirements: ['Zero fake testimonials or guaranteed-ROI promises', 'Explicit revision cap & exclusions in SOW'],
+      evaluationCriteria: ['Clear single-owner accountability', 'Concise jargon-free communication', 'Legally/ethically sound billing terms'],
+      evaluationChecklist: [
+        'QA checklist card included before launch',
+        'BLUF email surfaces action needed at the top',
+        'Client owns ad billing account clause included',
+        'Outreach message is under 100 words and personalized',
+      ],
+      commonMistakes: ['Listing 8 vague services in one proposal', 'Forgetting revision caps', 'Promising guaranteed rankings/sales'],
+      isFinalDeliverable: true,
+      estimatedHours: 2,
+    },
+  ],
+  examQuestionIds: [],
+};
